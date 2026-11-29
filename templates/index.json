@@ -39,58 +39,6 @@
         "lazyload_images": false
       }
     },
-    "mem_avantaje": {
-      "type": "text-with-icons",
-      "blocks": {
-        "av_livrare": {
-          "type": "text_block",
-          "settings": {
-            "icon": "truck",
-            "title": "Ajunge în maximum 5 zile lucrătoare",
-            "text": "<p>Imprimăm comanda în cel mult 3 zile, iar curierul o aduce în 1–2 zile.</p>"
-          }
-        },
-        "av_retur": {
-          "type": "text_block",
-          "settings": {
-            "icon": "calendar",
-            "title": "14 zile să te răzgândești",
-            "text": "<p>Nu ți-a venit sau nu e ce credeai? Ne scrii și îl returnezi, fără explicații.</p>"
-          }
-        },
-        "av_bumbac": {
-          "type": "text_block",
-          "settings": {
-            "icon": "plant",
-            "title": "Bumbac organic Stanley/Stella",
-            "text": "<p>Tricourile și hanoracele sunt Stanley/Stella, din bumbac organic certificat GOTS.</p>"
-          }
-        },
-        "av_plata": {
-          "type": "text_block",
-          "settings": {
-            "icon": "shield",
-            "title": "Plată sigură, cum vrei",
-            "text": "<p>Card, Apple Pay sau Google Pay, prin plată securizată. Noi nu vedem datele cardului.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "av_livrare",
-        "av_retur",
-        "av_bumbac",
-        "av_plata"
-      ],
-      "settings": {
-        "title": "",
-        "align_text": "center",
-        "desktop_columns_per_row": 4,
-        "icon_color": "#0064fa",
-        "button_label": "",
-        "button_link": "",
-        "alt": false
-      }
-    },
     "mem_lookbook": {
       "type": "mem-lookbook",
       "blocks": {
@@ -238,6 +186,58 @@
         "button_label": "Vezi tricoul"
       }
     },
+    "mem_avantaje": {
+      "type": "text-with-icons",
+      "blocks": {
+        "av_livrare": {
+          "type": "text_block",
+          "settings": {
+            "icon": "truck",
+            "title": "Ajunge în maximum 5 zile lucrătoare",
+            "text": "<p>Imprimăm comanda în cel mult 3 zile, iar curierul o aduce în 1–2 zile.</p>"
+          }
+        },
+        "av_retur": {
+          "type": "text_block",
+          "settings": {
+            "icon": "calendar",
+            "title": "14 zile să te răzgândești",
+            "text": "<p>Nu ți-a venit sau nu e ce credeai? Ne scrii și îl returnezi, fără explicații.</p>"
+          }
+        },
+        "av_bumbac": {
+          "type": "text_block",
+          "settings": {
+            "icon": "plant",
+            "title": "Bumbac organic Stanley/Stella",
+            "text": "<p>Tricourile și hanoracele sunt Stanley/Stella, din bumbac organic certificat GOTS.</p>"
+          }
+        },
+        "av_plata": {
+          "type": "text_block",
+          "settings": {
+            "icon": "shield",
+            "title": "Plată sigură, cum vrei",
+            "text": "<p>Card, Apple Pay sau Google Pay, prin plată securizată. Noi nu vedem datele cardului.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "av_livrare",
+        "av_retur",
+        "av_bumbac",
+        "av_plata"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "desktop_columns_per_row": 4,
+        "icon_color": "#0064fa",
+        "button_label": "",
+        "button_link": "",
+        "alt": false
+      }
+    },
     "mem_showcase": {
       "type": "mem-showcase",
       "settings": {
@@ -249,20 +249,6 @@
         "button_label": "Vezi stickerele",
         "show_add": true,
         "add_label": "Adaugă în coș"
-      }
-    },
-    "mem_noutati": {
-      "type": "mem-noutati",
-      "settings": {
-        "title": "Noutăți",
-        "description": "",
-        "limit": 20,
-        "collection": "",
-        "hide_sold_out": true,
-        "per_row": "medium",
-        "button_label": "",
-        "button_link": "",
-        "alt": false
       }
     },
     "text_columns_UwMzUK": {
@@ -754,10 +740,9 @@
   },
   "order": [
     "slideshow_eg8B6N",
-    "mem_avantaje",
     "mem_lookbook",
+    "mem_avantaje",
     "mem_showcase",
-    "mem_noutati",
     "text_columns_UwMzUK",
     "featured-collection-slider",
     "featured-collections",
