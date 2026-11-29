@@ -1,0 +1,92 @@
+{%- comment -%}
+  Memorabil: rând de poze cu tricouri purtate (prima pagină), care se derulează, cu „Vezi tricoul” sub fiecare.
+  Fiecare poză e un bloc „Tricou”: produsul + numărul pozei din produs (sau o poză aleasă separat).
+  Ordinea se schimbă trăgând blocurile în Customize. Stilurile sunt în assets/mem-lookbook.css.
+{%- endcomment -%}
+{{ 'mem-lookbook.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign s = section.settings
+-%}
+<section class="mem-lb" aria-labelledby="mem-lb-{{ section.id }}">
+  <div class="mem-lb__wrap">
+    <div class="mem-lb__head">
+      <div>
+        {%- if s.title != blank -%}<h2 class="mem-lb__title" id="mem-lb-{{ section.id }}">{{ s.title | escape }}</h2>{%- endif -%}
+        {%- if s.text != blank -%}<p class="mem-lb__text">{{ s.text | escape }}</p>{%- endif -%}
+      </div>
+      <div class="mem-lb__nav" aria-hidden="true">
+        <button type="button" class="mem-lb__arrow" data-dir="-1" tabindex="-1">‹</button>
+        <button type="button" class="mem-lb__arrow" data-dir="1" tabindex="-1">›</button>
+      </div>
+    </div>
+
+    <ul class="mem-lb__track" role="list" tabindex="0" aria-label="{{ s.title | escape }}">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign p = block.settings.product
+          if p == blank
+            continue
+          endif
+          assign idx = block.settings.photo | minus: 1
+          assign img = block.settings.image
+          if img == blank
+            assign img = p.images[idx] | default: p.featured_image
+          endif
+          assign name = block.settings.label
+          if name == blank
+            assign name = p.title | split: ' — ' | last
+          endif
+        -%}
+        <li class="mem-lb__card" {{ block.shopify_attributes }}>
+          <a class="mem-lb__media" href="{{ p.url }}" tabindex="-1" aria-hidden="true">
+            {%- if img != blank -%}
+              {{ img | image_url: width: 900 | image_tag: loading: 'lazy', widths: '360, 540, 720, 900', sizes: '(min-width: 990px) 25vw, 75vw', alt: name }}
+            {%- endif -%}
+          </a>
+          <div class="mem-lb__info">
+            <a class="mem-lb__name" href="{{ p.url }}">{{ name | escape }}</a>
+            <p class="mem-lb__price">
+              <span>{{ p.price | money }}</span>
+              {%- if p.compare_at_price > p.price -%}<s>{{ p.compare_at_price | money }}</s>{%- endif -%}
+            </p>
+            <a class="mem-lb__btn" href="{{ p.url }}">{{ s.button_label | default: 'Vezi tricoul' | escape }}</a>
+          </div>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+  <script>
+    (() => {
+      const root = document.currentScript.closest('.mem-lb');
+      const track = root.querySelector('.mem-lb__track');
+      root.querySelectorAll('.mem-lb__arrow').forEach((b) => b.addEventListener('click', () => {
+        track.scrollBy({ left: Number(b.dataset.dir) * track.clientWidth * 0.8, behavior: 'smooth' });
+      }));
+    })();
+  </script>
+</section>
+
+{% schema %}
+{
+  "name": "Memorabil: tricouri",
+  "tag": "div",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Titlu", "default": "Replici care se poartă" },
+    { "type": "text", "id": "text", "label": "Text", "default": "Tricouri cu mesaje pe care le înțelege toată lumea." },
+    { "type": "text", "id": "button_label", "label": "Text buton", "default": "Vezi tricoul" }
+  ],
+  "blocks": [
+    {
+      "type": "tricou",
+      "name": "Tricou",
+      "settings": [
+        { "type": "product", "id": "product", "label": "Produs" },
+        { "type": "range", "id": "photo", "label": "Poza din produs (nr.)", "min": 1, "max": 10, "step": 1, "default": 2, "info": "A câta poză din produs să apară. Ignorat dacă alegi o poză mai jos." },
+        { "type": "image_picker", "id": "image", "label": "Altă poză (opțional)" },
+        { "type": "text", "id": "label", "label": "Nume afișat (opțional)", "info": "Gol = numele produsului, fără „Tricou negru —”." }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Memorabil: tricouri" }]
+}
+{% endschema %}

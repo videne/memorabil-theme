@@ -603,11 +603,144 @@
         "bottom_padding": true,
         "lazyload_images": true
       }
+    },
+    "mem_lookbook": {
+      "type": "mem-lookbook",
+      "blocks": {
+        "lb_tricou_01": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-negru-viața-e-grea-dar-și-noi-proști",
+            "photo": 2
+          }
+        },
+        "lb_tricou_02": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-alb-eu-sunt-mama-la-copii-dar-și-pofta-inimii",
+            "photo": 2
+          }
+        },
+        "lb_tricou_03": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-negru-serviciul-nu-i-carciuma-sa-stai-toata-ziua-acolo",
+            "photo": 2
+          }
+        },
+        "lb_tricou_04": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-negru-frumoasa-nedormita",
+            "photo": 2
+          }
+        },
+        "lb_tricou_05": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-negru-am-o-varsta-și-se-simte",
+            "photo": 2
+          }
+        },
+        "lb_tricou_06": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-negru-n-ai-tu-dialog-cu-mine",
+            "photo": 2
+          }
+        },
+        "lb_tricou_07": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-negru-am-nervi",
+            "photo": 1
+          }
+        },
+        "lb_tricou_08": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-alb-nu-faci-dumneata-ordine-la-mine-in-birou",
+            "photo": 2
+          }
+        },
+        "lb_tricou_09": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-alb-ma-culc-cu-nervi-ma-scol-cu-nervi",
+            "photo": 2
+          }
+        },
+        "lb_tricou_10": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-alb-merg-prin-viata-pe-avarii",
+            "photo": 2
+          }
+        },
+        "lb_tricou_11": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-negru-cu-sapun-ma-spal-pe-piele-și-pe-suflet-cu-manele",
+            "photo": 2
+          }
+        },
+        "lb_tricou_12": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-cum-stai-cu-nervii",
+            "photo": 2
+          }
+        },
+        "lb_tricou_13": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-alb-pitica-nenorocita",
+            "photo": 2
+          }
+        },
+        "lb_tricou_14": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-alb-n-ai-tu-dialog-cu-mine",
+            "photo": 2
+          }
+        },
+        "lb_tricou_15": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-negru-nu-faci-dumneata-ordine-la-mine-in-birou",
+            "photo": 2
+          }
+        }
+      },
+      "block_order": [
+        "lb_tricou_01",
+        "lb_tricou_02",
+        "lb_tricou_03",
+        "lb_tricou_04",
+        "lb_tricou_05",
+        "lb_tricou_06",
+        "lb_tricou_07",
+        "lb_tricou_08",
+        "lb_tricou_09",
+        "lb_tricou_10",
+        "lb_tricou_11",
+        "lb_tricou_12",
+        "lb_tricou_13",
+        "lb_tricou_14",
+        "lb_tricou_15"
+      ],
+      "settings": {
+        "title": "Replici care se poartă",
+        "text": "Tricouri cu mesaje pe care le înțelege toată lumea.",
+        "button_label": "Vezi tricoul"
+      }
     }
   },
   "order": [
     "slideshow_eg8B6N",
     "mem_avantaje",
+    "mem_lookbook",
     "mem_showcase",
     "mem_noutati",
     "text_columns_UwMzUK",
