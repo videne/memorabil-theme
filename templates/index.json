@@ -110,6 +110,46 @@
             "label": ""
           }
         },
+        "lb_tricou_11": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-negru-cu-sapun-ma-spal-pe-piele-și-pe-suflet-cu-manele",
+            "photo": 2,
+            "label": ""
+          }
+        },
+        "lb_tricou_07": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-negru-am-nervi",
+            "photo": 1,
+            "label": ""
+          }
+        },
+        "lb_tricou_06": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-negru-n-ai-tu-dialog-cu-mine",
+            "photo": 2,
+            "label": ""
+          }
+        },
+        "lb_tricou_13": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-alb-pitica-nenorocita",
+            "photo": 2,
+            "label": ""
+          }
+        },
+        "lb_tricou_12": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-cum-stai-cu-nervii",
+            "photo": 2,
+            "label": ""
+          }
+        },
         "lb_tricou_02": {
           "type": "tricou",
           "settings": {
@@ -134,27 +174,19 @@
             "label": ""
           }
         },
+        "lb_tricou_14": {
+          "type": "tricou",
+          "settings": {
+            "product": "tricou-alb-n-ai-tu-dialog-cu-mine",
+            "photo": 2,
+            "label": ""
+          }
+        },
         "lb_tricou_05": {
           "type": "tricou",
           "settings": {
             "product": "tricou-negru-am-o-varsta-și-se-simte",
             "photo": 2,
-            "label": ""
-          }
-        },
-        "lb_tricou_06": {
-          "type": "tricou",
-          "settings": {
-            "product": "tricou-negru-n-ai-tu-dialog-cu-mine",
-            "photo": 2,
-            "label": ""
-          }
-        },
-        "lb_tricou_07": {
-          "type": "tricou",
-          "settings": {
-            "product": "tricou-negru-am-nervi",
-            "photo": 1,
             "label": ""
           }
         },
@@ -181,56 +213,24 @@
             "photo": 2,
             "label": ""
           }
-        },
-        "lb_tricou_11": {
-          "type": "tricou",
-          "settings": {
-            "product": "tricou-negru-cu-sapun-ma-spal-pe-piele-și-pe-suflet-cu-manele",
-            "photo": 2,
-            "label": ""
-          }
-        },
-        "lb_tricou_12": {
-          "type": "tricou",
-          "settings": {
-            "product": "tricou-cum-stai-cu-nervii",
-            "photo": 2,
-            "label": ""
-          }
-        },
-        "lb_tricou_13": {
-          "type": "tricou",
-          "settings": {
-            "product": "tricou-alb-pitica-nenorocita",
-            "photo": 2,
-            "label": ""
-          }
-        },
-        "lb_tricou_14": {
-          "type": "tricou",
-          "settings": {
-            "product": "tricou-alb-n-ai-tu-dialog-cu-mine",
-            "photo": 2,
-            "label": ""
-          }
         }
       },
       "block_order": [
         "lb_tricou_15",
         "lb_tricou_01",
+        "lb_tricou_11",
+        "lb_tricou_07",
+        "lb_tricou_06",
+        "lb_tricou_13",
+        "lb_tricou_12",
         "lb_tricou_02",
         "lb_tricou_03",
         "lb_tricou_04",
+        "lb_tricou_14",
         "lb_tricou_05",
-        "lb_tricou_06",
-        "lb_tricou_07",
         "lb_tricou_08",
         "lb_tricou_09",
-        "lb_tricou_10",
-        "lb_tricou_11",
-        "lb_tricou_12",
-        "lb_tricou_13",
-        "lb_tricou_14"
+        "lb_tricou_10"
       ],
       "settings": {
         "title": "Replici care se poartă",
