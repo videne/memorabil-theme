@@ -750,10 +750,101 @@
         "button_link": "shopify://collections/semne-de-carte",
         "alt": false
       }
+    },
+    "mem_categorii": {
+      "type": "mem-categories",
+      "blocks": {
+        "mcat_tricouri_1": {
+          "type": "categorie",
+          "settings": {
+            "collection": "tricouri",
+            "label": "Tricouri",
+            "link": "",
+            "bg": "#0064fa",
+            "fg": "#ffffff"
+          }
+        },
+        "mcat_stickere_2": {
+          "type": "categorie",
+          "settings": {
+            "collection": "stickere",
+            "label": "Stickere",
+            "link": "",
+            "bg": "#ff5a40",
+            "fg": "#231f1d"
+          }
+        },
+        "mcat_semne_3": {
+          "type": "categorie",
+          "settings": {
+            "collection": "semne-de-carte",
+            "label": "Semne de carte",
+            "link": "",
+            "bg": "#ffd23f",
+            "fg": "#231f1d"
+          }
+        },
+        "mcat_cani_4": {
+          "type": "categorie",
+          "settings": {
+            "collection": "cani-personalizate",
+            "label": "Căni",
+            "link": "",
+            "bg": "#231f1d",
+            "fg": "#ffffff"
+          }
+        },
+        "mcat_felicitari_5": {
+          "type": "categorie",
+          "settings": {
+            "collection": "felicitari",
+            "label": "Felicitări",
+            "link": "",
+            "bg": "#ff8fab",
+            "fg": "#231f1d"
+          }
+        },
+        "mcat_tote_6": {
+          "type": "categorie",
+          "settings": {
+            "collection": "tote-bag",
+            "label": "Tote bag",
+            "link": "",
+            "bg": "#2ec4a0",
+            "fg": "#231f1d"
+          }
+        },
+        "mcat_hanorace_7": {
+          "type": "categorie",
+          "settings": {
+            "collection": "hanorace-cumpara-online-memorabil",
+            "label": "Hanorace",
+            "link": "",
+            "bg": "#6a4cff",
+            "fg": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "mcat_tricouri_1",
+        "mcat_stickere_2",
+        "mcat_semne_3",
+        "mcat_cani_4",
+        "mcat_felicitari_5",
+        "mcat_tote_6",
+        "mcat_hanorace_7"
+      ],
+      "settings": {
+        "title": "",
+        "aria_label": "Categorii",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
     }
   },
   "order": [
     "slideshow_eg8B6N",
+    "mem_categorii",
     "mem_lookbook",
     "mem_avantaje",
     "mem_showcase",

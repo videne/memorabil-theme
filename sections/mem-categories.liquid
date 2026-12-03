@@ -1,0 +1,129 @@
+{%- comment -%}
+  Memorabil: rând de butoane colorate spre categorii, sub imaginea mare de pe prima pagină.
+  Fiecare bloc „Categorie” = colecție + text + culoare fundal/text. Pe desktop butoanele stau centrate pe un rând
+  (trec pe două dacă nu încap); pe telefon se derulează în lateral. Stilurile sunt aici, în {% style %}.
+{%- endcomment -%}
+{%- assign s = section.settings -%}
+{%- if section.blocks.size > 0 -%}
+  <nav class="mcat mcat--{{ section.id }}" aria-label="{{ s.aria_label | default: 'Categorii' | escape }}">
+    {%- if s.title != blank -%}
+      <h2 class="mcat__title">{{ s.title | escape }}</h2>
+    {%- endif -%}
+    <ul class="mcat__list" role="list">
+      {%- for block in section.blocks -%}
+        {%- assign c = block.settings.collection -%}
+        {%- assign url = block.settings.link -%}
+        {%- if url == blank and c != blank -%}{%- assign url = c.url -%}{%- endif -%}
+        {%- assign label = block.settings.label -%}
+        {%- if label == blank and c != blank -%}{%- assign label = c.title -%}{%- endif -%}
+        {%- if url != blank and label != blank -%}
+          <li {{ block.shopify_attributes }}>
+            <a
+              class="mcat__pill"
+              href="{{ url }}"
+              style="--mcat-bg: {{ block.settings.bg }}; --mcat-fg: {{ block.settings.fg }};"
+            >
+              <span>{{ label | escape }}</span>
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="16" height="16"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+        {%- endif -%}
+      {%- endfor -%}
+    </ul>
+  </nav>
+{%- endif -%}
+
+{% style %}
+  .mcat {
+    padding: {{ s.padding_top }}px 0 {{ s.padding_bottom }}px;
+  }
+  .mcat__title {
+    margin: 0 0 14px;
+    text-align: center;
+    font-size: 1.25rem;
+  }
+  .mcat__list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 0 auto;
+    padding: 0 20px;
+    max-width: 1200px;
+    list-style: none;
+  }
+  .mcat__list li { margin: 0; }
+  .mcat__pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 48px;
+    padding: 0 20px;
+    border-radius: 999px;
+    background: var(--mcat-bg, #0064fa);
+    color: var(--mcat-fg, #fff);
+    font-weight: 800;
+    font-size: 1rem;
+    line-height: 1;
+    letter-spacing: 0.01em;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: 0 2px 0 rgb(0 0 0 / 0.18);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .mcat__pill svg { flex-shrink: 0; transition: transform 0.15s ease; }
+  .mcat__pill:hover,
+  .mcat__pill:focus-visible {
+    color: var(--mcat-fg, #fff);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 0 rgb(0 0 0 / 0.18);
+  }
+  .mcat__pill:hover svg { transform: translateX(3px); }
+  .mcat__pill:focus-visible { outline: 3px solid #231f1d; outline-offset: 3px; }
+  @media (max-width: 749px) {
+    .mcat__list {
+      flex-wrap: nowrap;
+      justify-content: flex-start;
+      overflow-x: auto;
+      scroll-snap-type: x proximity;
+      scrollbar-width: none;
+      padding-bottom: 6px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .mcat__list::-webkit-scrollbar { display: none; }
+    .mcat__list li { scroll-snap-align: start; flex-shrink: 0; }
+    .mcat__pill { min-height: 44px; padding: 0 16px; font-size: 0.95rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .mcat__pill, .mcat__pill svg { transition: none; }
+    .mcat__pill:hover { transform: none; }
+  }
+{% endstyle %}
+
+{% schema %}
+{
+  "name": "Memorabil: categorii",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Titlu (opțional)" },
+    { "type": "text", "id": "aria_label", "label": "Nume pentru cititoare de ecran", "default": "Categorii" },
+    { "type": "range", "id": "padding_top", "label": "Spațiu sus", "min": 0, "max": 60, "step": 4, "unit": "px", "default": 20 },
+    { "type": "range", "id": "padding_bottom", "label": "Spațiu jos", "min": 0, "max": 60, "step": 4, "unit": "px", "default": 20 }
+  ],
+  "blocks": [
+    {
+      "type": "categorie",
+      "name": "Categorie",
+      "settings": [
+        { "type": "collection", "id": "collection", "label": "Colecție" },
+        { "type": "text", "id": "label", "label": "Text buton", "info": "Gol = numele colecției." },
+        { "type": "url", "id": "link", "label": "Link (opțional)", "info": "Gol = colecția aleasă." },
+        { "type": "color", "id": "bg", "label": "Culoare fundal", "default": "#0064fa" },
+        { "type": "color", "id": "fg", "label": "Culoare text", "default": "#ffffff" }
+      ]
+    }
+  ],
+  "max_blocks": 12,
+  "presets": [{ "name": "Memorabil: categorii" }],
+  "disabled_on": { "groups": ["footer", "header", "custom.popups"] }
+}
+{% endschema %}
