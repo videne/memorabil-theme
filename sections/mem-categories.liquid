@@ -81,8 +81,6 @@
   .mcat__pill:hover svg { transform: translateX(3px); }
   .mcat__pill:focus-visible { outline: 3px solid #231f1d; outline-offset: 3px; }
   @media (max-width: 749px) {
-    /* Butonul plutitor „MENIU” din Streamline stă peste marginea de jos a imaginii mari: lăsăm loc sub el. */
-    .mcat { padding-top: {{ s.padding_top | plus: 64 }}px; }
     .mcat__list {
       flex-wrap: nowrap;
       justify-content: flex-start;
