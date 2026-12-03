@@ -736,6 +736,20 @@
         "bottom_padding": true,
         "lazyload_images": true
       }
+    },
+    "mem_semne_carte": {
+      "type": "mem-noutati",
+      "settings": {
+        "title": "Semne de carte",
+        "description": "<p>Pentru cei care citesc „doar încă un capitol” până la 3 dimineața. 15 lei bucata.</p>",
+        "limit": 12,
+        "collection": "semne-de-carte",
+        "hide_sold_out": true,
+        "per_row": "medium",
+        "button_label": "Vezi toate semnele de carte",
+        "button_link": "shopify://collections/semne-de-carte",
+        "alt": false
+      }
     }
   },
   "order": [
@@ -743,6 +757,7 @@
     "mem_lookbook",
     "mem_avantaje",
     "mem_showcase",
+    "mem_semne_carte",
     "text_columns_UwMzUK",
     "featured-collection-slider",
     "featured-collections",
