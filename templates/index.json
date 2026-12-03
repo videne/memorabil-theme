@@ -769,7 +769,7 @@
           "settings": {
             "collection": "stickere",
             "label": "Stickere",
-            "link": "",
+            "link": "shopify://products/stickerele-tribunului",
             "bg": "#ff5a40",
             "fg": "#231f1d"
           }
