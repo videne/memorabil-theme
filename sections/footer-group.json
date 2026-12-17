@@ -24,6 +24,7 @@
     },
     "footer": {
       "type": "footer",
+      "disabled": true,
       "settings": {
         "show_newsletter": false,
         "newsletter_title": "Join the club",
@@ -37,8 +38,7 @@
         "show_payment_icons": true,
         "show_copyright": true,
         "copyright_text": ""
-      },
-      "disabled": true
+      }
     },
     "mem_footer": {
       "type": "mem-footer",
@@ -55,8 +55,8 @@
           "type": "perk",
           "settings": {
             "icon": "bumbac",
-            "title": "Bumbac organic Stanley/Stella",
-            "text": "Tricouri și hanorace din bumbac organic certificat GOTS, moi și trainice."
+            "title": "Imprimat în București, la comandă",
+            "text": "Tricouri și hanorace Stanley/Stella, din bumbac organic, imprimate doar când le alegi tu."
           }
         },
         "perk_retur": {

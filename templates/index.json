@@ -29,6 +29,7 @@
       "block_order": [
         "image_wm79jE"
       ],
+      "disabled": true,
       "name": "t:sections.slideshow.presets.hero_optional_slideshow.name",
       "settings": {
         "style": "arrows",
@@ -401,6 +402,7 @@
     },
     "featured-collection-slider": {
       "type": "featured-collection-slider",
+      "disabled": true,
       "settings": {
         "title": "Cele mai populare",
         "description": "Modelele pe care le comandă toată lumea. Există un motiv.",
@@ -443,6 +445,7 @@
         "featured-collections-2",
         "featured-collections-3"
       ],
+      "disabled": true,
       "settings": {
         "title": "Categorii de produse",
         "alt": false
@@ -539,6 +542,7 @@
         "replica_8",
         "replica_9"
       ],
+      "disabled": true,
       "settings": {
         "eyebrow": "Replici care au rămas",
         "title": "Le-ai auzit. Acum le poți purta.",
@@ -561,6 +565,7 @@
       "block_order": [
         "mem_statement_text"
       ],
+      "disabled": true,
       "settings": {
         "align_text": "left",
         "narrow_column": false,
@@ -569,6 +574,7 @@
     },
     "featured-collection-slider2": {
       "type": "featured-collection-slider",
+      "disabled": true,
       "settings": {
         "title": "Căni memorabile",
         "description": "Aceleași replici, în varianta cu cafea. Cadou bun de pus pe biroul cuiva.",
@@ -615,6 +621,7 @@
         "cifra_3",
         "cifra_4"
       ],
+      "disabled": true,
       "settings": {
         "title": "Pe scurt, despre Memorabil",
         "button_label": "",
@@ -623,6 +630,7 @@
     },
     "featured-collection": {
       "type": "featured-collection-slider",
+      "disabled": true,
       "settings": {
         "title": "Hanorace memorabile",
         "description": "Mai mult material, aceleași mesaje. Pentru zilele comode cu ceva de zis.",
@@ -633,6 +641,7 @@
     },
     "text_and_image_TmnPDw": {
       "type": "text-and-image",
+      "disabled": true,
       "settings": {
         "image": "shopify://shop_images/banner_alexa_lincu.jpg",
         "image_mask": "none",
@@ -654,6 +663,7 @@
     },
     "featured_collection_8KwEC7": {
       "type": "featured-collection",
+      "disabled": true,
       "settings": {
         "title": "Memorabil x Varzzza",
         "description": "",
@@ -667,6 +677,7 @@
     },
     "text-and-image": {
       "type": "text-and-image",
+      "disabled": true,
       "settings": {
         "image": "shopify://shop_images/Direct_din_inima_naturii_1.jpg",
         "image_mask": "none",
@@ -689,6 +700,7 @@
     },
     "mem_subscribe": {
       "type": "mem-subscribe",
+      "disabled": true,
       "settings": {
         "eyebrow": "Newsletter",
         "title_before": "Modele noi, glume noi. Le primești",
