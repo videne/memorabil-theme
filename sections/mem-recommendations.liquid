@@ -42,7 +42,10 @@
                 <span class="mem-recs__now">{{ item.price | money }}</span>
               {%- endif -%}
             </p>
-            {%- if single -%}
+            {%- capture mem_paused -%}{%- render 'mem-paused', product: item -%}{%- endcapture -%}
+            {%- if mem_paused == '1' -%}
+              <a class="mem-recs__btn mem-recs__btn--ghost" href="{{ item.url }}">{{ settings.mem_pause_button | default: 'Revine în ianuarie' | escape }}</a>
+            {%- elsif single -%}
               <form class="mem-recs__form" action="{{ routes.cart_add_url }}" method="post" data-mem-recs-add>
                 <input type="hidden" name="id" value="{{ item.first_available_variant.id }}">
                 <button type="submit" class="mem-recs__btn" aria-label="Adaugă în coș: {{ item.title | escape }}">

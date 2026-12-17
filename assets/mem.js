@@ -352,3 +352,22 @@ if (!customElements.get('mem-delivery-estimate')) customElements.define('mem-del
 if (!customElements.get('mem-savings')) customElements.define('mem-savings', MemSavings);
 if (!customElements.get('mem-free-shipping')) customElements.define('mem-free-shipping', MemFreeShipping);
 if (!customElements.get('mem-recommendations')) customElements.define('mem-recommendations', MemRecommendations);
+
+/* Pauza de sărbători: dacă în coș e un produs la comandă oprit (snippets/mem-paused.liquid, cart-item.liquid),
+   butoanele de finalizare a comenzii se dezactivează până îl scoți din coș. */
+(function () {
+  var t;
+  function check() {
+    var paused = !!document.querySelector('[data-mem-paused-item]');
+    document.querySelectorAll('button[name="checkout"]').forEach(function (b) {
+      if (paused) { b.disabled = true; b.setAttribute('data-mem-paused', ''); }
+      else if (b.hasAttribute('data-mem-paused')) { b.disabled = false; b.removeAttribute('data-mem-paused'); }
+    });
+  }
+  function schedule() { clearTimeout(t); t = setTimeout(check, 50); }
+  function start() {
+    check();
+    new MutationObserver(schedule).observe(document.body, { childList: true, subtree: true });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();

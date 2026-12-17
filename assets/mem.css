@@ -760,3 +760,9 @@
 @media (max-width: 768px) {
   .product-block--header .mem-badges--title { justify-content: center; }
 }
+
+/* Pauza de sărbători (snippets/mem-paused.liquid) */
+.mem-paused__btn[disabled] { opacity: 1; cursor: default; background: #eef3ff; color: #1d3fbf; border-color: #c9d6ff; }
+.mem-paused__note { margin: 12px 0 0; font-size: 0.95em; line-height: 1.45; text-align: left; }
+.mem-paused__cart { margin: 6px 0; font-size: 0.85em; color: #e1251b; font-weight: 600; }
+button[name="checkout"][data-mem-paused] { opacity: 0.5; cursor: not-allowed; }

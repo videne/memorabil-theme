@@ -33,7 +33,8 @@
       </p>
       <div class="mh-show__actions">
         <a class="mh-btn mh-btn--blue" href="{{ p.url }}">{{ s.button_label | default: 'Vezi produsul' | escape }}</a>
-        {%- if s.show_add and p.available and p.has_only_default_variant -%}
+        {%- capture mem_paused -%}{%- render 'mem-paused', product: p -%}{%- endcapture -%}
+        {%- if s.show_add and p.available and p.has_only_default_variant and mem_paused != '1' -%}
           <form action="{{ routes.cart_add_url }}" method="post" class="mh-show__form">
             <input type="hidden" name="id" value="{{ p.selected_or_first_available_variant.id }}">
             <input type="hidden" name="quantity" value="1">

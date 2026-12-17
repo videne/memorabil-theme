@@ -27,6 +27,10 @@
           {%- endfor -%}
         </div>
       {%- endunless -%}
+      {%- capture mem_paused -%}{%- render 'mem-paused', product: product.product -%}{%- endcapture -%}
+      {%- if mem_paused == '1' -%}
+        <p class="mem-paused__cart" data-mem-paused-item>{{ settings.mem_pause_button | default: 'Revine în ianuarie' | escape }}. Scoate-l din coș ca să poți finaliza comanda.</p>
+      {%- endif -%}
       {%- comment -%} Memorabil: link „Șterge” (pune cantitatea pe 0; vezi assets/mem.js) {%- endcomment -%}
       <button type="button" class="mem-cart__remove" data-mem-remove="{{ product.key }}" aria-label="Șterge {{ product.product.title | escape }} din coș">Șterge</button>
       <div class="{% if product.selling_plan_allocation == empty %}hide {% endif %}">

@@ -846,6 +846,29 @@
       },
       {
         "type": "header",
+        "content": "Pauză: produse la comandă"
+      },
+      {
+        "type": "checkbox",
+        "id": "mem_pause_enable",
+        "label": "Oprește comenzile la produsele la comandă",
+        "info": "Tricourile, hanoracele, cănile și tote bag-urile nu se mai pot pune în coș. Rămân de cumpărat doar „Tipurile de produs din stoc” de mai sus.",
+        "default": false
+      },
+      {
+        "type": "text",
+        "id": "mem_pause_button",
+        "label": "Textul butonului",
+        "default": "Revine în ianuarie"
+      },
+      {
+        "type": "textarea",
+        "id": "mem_pause_note",
+        "label": "Textul de sub buton",
+        "default": "Am luat o pauză de sărbători. Poți comanda din nou din ianuarie. Până atunci, stickerele, felicitările și semnele de carte pleacă în continuare."
+      },
+      {
+        "type": "header",
         "content": "Etichete"
       },
       {

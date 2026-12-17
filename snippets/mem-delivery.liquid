@@ -27,7 +27,8 @@
   endif
   assign holidays = settings.mem_holidays | strip_newlines | replace: ' ', ''
 -%}
-{%- if product.available -%}
+{%- capture mem_paused -%}{%- render 'mem-paused', product: product -%}{%- endcapture -%}
+{%- if product.available and mem_paused != '1' -%}
   <div class="product-block mem-delivery-block" {{ block.shopify_attributes }}>
     <mem-delivery-estimate
       class="mem-delivery"
