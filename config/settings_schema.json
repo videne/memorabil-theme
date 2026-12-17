@@ -846,6 +846,36 @@
       },
       {
         "type": "header",
+        "content": "Crăciun: produse din stoc"
+      },
+      {
+        "type": "checkbox",
+        "id": "mem_xmas_enable",
+        "label": "Arată „primești până la Crăciun”",
+        "info": "Cardul albastru de deasupra butonului de coș, doar la „Tipurile de produs din stoc”.",
+        "default": true
+      },
+      {
+        "type": "text",
+        "id": "mem_xmas_until",
+        "label": "Afișează până la (inclusiv)",
+        "info": "Data în format AAAA-LL-ZZ. Alege ultima zi în care o comandă chiar ajunge până pe 24 decembrie. După ea, cardul dispare singur.",
+        "default": "2026-12-21"
+      },
+      {
+        "type": "text",
+        "id": "mem_xmas_title",
+        "label": "Titlu",
+        "default": "Comandă acum și primești până la Crăciun"
+      },
+      {
+        "type": "text",
+        "id": "mem_xmas_note",
+        "label": "Text mic",
+        "default": "Pentru comenzile plasate până luni, 21 decembrie. Coletul pleacă în următoarea zi lucrătoare și ajunge în 2 zile."
+      },
+      {
+        "type": "header",
         "content": "Pauză: produse la comandă"
       },
       {

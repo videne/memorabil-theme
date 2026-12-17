@@ -766,3 +766,28 @@
 .mem-paused__note { margin: 12px 0 0; font-size: 0.95em; line-height: 1.45; text-align: left; }
 .mem-paused__cart { margin: 6px 0; font-size: 0.85em; color: #e1251b; font-weight: 600; }
 button[name="checkout"][data-mem-paused] { opacity: 0.5; cursor: not-allowed; }
+
+/* Crăciun: „Comandă acum și primești până la Crăciun” (snippets/mem-xmas.liquid) */
+.mem-xmas {
+  position: relative; overflow: hidden;
+  display: flex; align-items: center; gap: 14px;
+  margin: 0 0 16px; padding: 16px 18px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #0064fa 0%, #0047c2 100%);
+  color: #fff; text-align: left;
+  box-shadow: 0 8px 22px rgba(0, 100, 250, 0.22);
+}
+.mem-xmas__snow { position: absolute; right: -22px; top: -26px; color: rgba(255, 255, 255, 0.16); pointer-events: none; }
+.mem-xmas__icon {
+  position: relative; flex: 0 0 auto;
+  display: grid; place-items: center; width: 48px; height: 48px;
+  border-radius: 50%; background: #fff; color: #e1251b;
+}
+.mem-xmas__text { position: relative; display: flex; flex-direction: column; gap: 4px; }
+.mem-xmas__title { font-size: 17px; font-weight: 800; line-height: 1.25; letter-spacing: -0.01em; }
+.mem-xmas__note { font-size: 13.5px; line-height: 1.4; color: rgba(255, 255, 255, 0.88); }
+@media (max-width: 589px) {
+  .mem-xmas { padding: 14px 14px; gap: 12px; }
+  .mem-xmas__icon { width: 42px; height: 42px; }
+  .mem-xmas__title { font-size: 16px; }
+}
