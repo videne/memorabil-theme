@@ -39,6 +39,97 @@
         "lazyload_images": false
       }
     },
+    "mem_categorii": {
+      "type": "mem-categories",
+      "blocks": {
+        "mcat_tricouri_1": {
+          "type": "categorie",
+          "settings": {
+            "collection": "tricouri",
+            "label": "Tricouri",
+            "link": "",
+            "bg": "#0064fa",
+            "fg": "#ffffff"
+          }
+        },
+        "mcat_stickere_2": {
+          "type": "categorie",
+          "settings": {
+            "collection": "stickere",
+            "label": "Stickere",
+            "link": "shopify://products/stickerele-tribunului",
+            "bg": "#ff5a40",
+            "fg": "#231f1d"
+          }
+        },
+        "mcat_semne_3": {
+          "type": "categorie",
+          "settings": {
+            "collection": "semne-de-carte",
+            "label": "Semne de carte",
+            "link": "",
+            "bg": "#ffd23f",
+            "fg": "#231f1d"
+          }
+        },
+        "mcat_cani_4": {
+          "type": "categorie",
+          "settings": {
+            "collection": "cani-personalizate",
+            "label": "Căni",
+            "link": "",
+            "bg": "#231f1d",
+            "fg": "#ffffff"
+          }
+        },
+        "mcat_felicitari_5": {
+          "type": "categorie",
+          "settings": {
+            "collection": "felicitari",
+            "label": "Felicitări",
+            "link": "",
+            "bg": "#ff8fab",
+            "fg": "#231f1d"
+          }
+        },
+        "mcat_tote_6": {
+          "type": "categorie",
+          "settings": {
+            "collection": "tote-bag",
+            "label": "Tote bag",
+            "link": "",
+            "bg": "#2ec4a0",
+            "fg": "#231f1d"
+          }
+        },
+        "mcat_hanorace_7": {
+          "type": "categorie",
+          "settings": {
+            "collection": "hanorace-cumpara-online-memorabil",
+            "label": "Hanorace",
+            "link": "",
+            "bg": "#6a4cff",
+            "fg": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "mcat_tricouri_1",
+        "mcat_stickere_2",
+        "mcat_semne_3",
+        "mcat_cani_4",
+        "mcat_felicitari_5",
+        "mcat_tote_6",
+        "mcat_hanorace_7"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "aria_label": "Categorii",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
     "mem_lookbook": {
       "type": "mem-lookbook",
       "blocks": {
@@ -180,6 +271,7 @@
         "lb_tricou_09",
         "lb_tricou_10"
       ],
+      "disabled": true,
       "settings": {
         "title": "Replici care se poartă",
         "text": "Tricouri cu mesaje pe care le înțelege toată lumea.",
@@ -228,6 +320,7 @@
         "av_bumbac",
         "av_plata"
       ],
+      "disabled": true,
       "settings": {
         "title": "",
         "align_text": "center",
@@ -249,6 +342,20 @@
         "button_label": "Vezi stickerele",
         "show_add": true,
         "add_label": "Adaugă în coș"
+      }
+    },
+    "mem_semne_carte": {
+      "type": "mem-noutati",
+      "settings": {
+        "title": "Semne de carte",
+        "description": "<p>Pentru cei care citesc „doar încă un capitol” până la 3 dimineața. 15 lei bucata.</p>",
+        "limit": 12,
+        "collection": "semne-de-carte",
+        "hide_sold_out": true,
+        "per_row": "medium",
+        "button_label": "Vezi toate semnele de carte",
+        "button_link": "shopify://collections/semne-de-carte",
+        "alt": false
       }
     },
     "text_columns_UwMzUK": {
@@ -735,110 +842,6 @@
         "top_padding": true,
         "bottom_padding": true,
         "lazyload_images": true
-      }
-    },
-    "mem_semne_carte": {
-      "type": "mem-noutati",
-      "settings": {
-        "title": "Semne de carte",
-        "description": "<p>Pentru cei care citesc „doar încă un capitol” până la 3 dimineața. 15 lei bucata.</p>",
-        "limit": 12,
-        "collection": "semne-de-carte",
-        "hide_sold_out": true,
-        "per_row": "medium",
-        "button_label": "Vezi toate semnele de carte",
-        "button_link": "shopify://collections/semne-de-carte",
-        "alt": false
-      }
-    },
-    "mem_categorii": {
-      "type": "mem-categories",
-      "blocks": {
-        "mcat_tricouri_1": {
-          "type": "categorie",
-          "settings": {
-            "collection": "tricouri",
-            "label": "Tricouri",
-            "link": "",
-            "bg": "#0064fa",
-            "fg": "#ffffff"
-          }
-        },
-        "mcat_stickere_2": {
-          "type": "categorie",
-          "settings": {
-            "collection": "stickere",
-            "label": "Stickere",
-            "link": "shopify://products/stickerele-tribunului",
-            "bg": "#ff5a40",
-            "fg": "#231f1d"
-          }
-        },
-        "mcat_semne_3": {
-          "type": "categorie",
-          "settings": {
-            "collection": "semne-de-carte",
-            "label": "Semne de carte",
-            "link": "",
-            "bg": "#ffd23f",
-            "fg": "#231f1d"
-          }
-        },
-        "mcat_cani_4": {
-          "type": "categorie",
-          "settings": {
-            "collection": "cani-personalizate",
-            "label": "Căni",
-            "link": "",
-            "bg": "#231f1d",
-            "fg": "#ffffff"
-          }
-        },
-        "mcat_felicitari_5": {
-          "type": "categorie",
-          "settings": {
-            "collection": "felicitari",
-            "label": "Felicitări",
-            "link": "",
-            "bg": "#ff8fab",
-            "fg": "#231f1d"
-          }
-        },
-        "mcat_tote_6": {
-          "type": "categorie",
-          "settings": {
-            "collection": "tote-bag",
-            "label": "Tote bag",
-            "link": "",
-            "bg": "#2ec4a0",
-            "fg": "#231f1d"
-          }
-        },
-        "mcat_hanorace_7": {
-          "type": "categorie",
-          "settings": {
-            "collection": "hanorace-cumpara-online-memorabil",
-            "label": "Hanorace",
-            "link": "",
-            "bg": "#6a4cff",
-            "fg": "#ffffff"
-          }
-        }
-      },
-      "block_order": [
-        "mcat_tricouri_1",
-        "mcat_stickere_2",
-        "mcat_semne_3",
-        "mcat_cani_4",
-        "mcat_felicitari_5",
-        "mcat_tote_6",
-        "mcat_hanorace_7"
-      ],
-      "settings": {
-        "title": "",
-        "aria_label": "Categorii",
-        "padding_top": 20,
-        "padding_bottom": 20
       }
     }
   },
