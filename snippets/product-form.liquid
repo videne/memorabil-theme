@@ -1,4 +1,5 @@
 {%- capture mem_paused -%}{%- render 'mem-paused', product: product -%}{%- endcapture -%}
+{%- render 'mem-xmas', product: product -%}
 {% form 'product', product, id: form_id, class: 'product-single__form small--text-center' %}
   <input type="hidden" name="data-product-id" value="{{ product.id }}">
 

@@ -371,3 +371,15 @@ if (!customElements.get('mem-recommendations')) customElements.define('mem-recom
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
+
+/* Cardul de Crăciun (snippets/mem-xmas.liquid) dispare după data din data-mem-until, chiar dacă pagina e din cache. */
+(function () {
+  function run() {
+    var d = new Date();
+    var today = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    document.querySelectorAll('[data-mem-until]').forEach(function (el) {
+      if (today > el.getAttribute('data-mem-until')) el.remove();
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})();
