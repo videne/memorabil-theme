@@ -1,3 +1,4 @@
+{%- capture mem_paused -%}{%- render 'mem-paused', product: product -%}{%- endcapture -%}
 {% form 'product', product, id: form_id, class: 'product-single__form small--text-center' %}
   <input type="hidden" name="data-product-id" value="{{ product.id }}">
 
@@ -8,7 +9,7 @@
     endif
 
     assign enable_dynamic_buttons = false
-    if show_dynamic_checkout and gift_card_recipient_feature_active == false
+    if show_dynamic_checkout and gift_card_recipient_feature_active == false and mem_paused != '1'
       unless template contains 'preorder'
         assign enable_dynamic_buttons = true
       endunless
@@ -35,6 +36,17 @@
       endunless
     -%}
 
+    {%- if mem_paused == '1' -%}
+      {%- comment -%} Memorabil: pauza de sărbători, fără buton de coș (vezi snippets/mem-paused.liquid) {%- endcomment -%}
+      {%- comment -%} buton ascuns, doar ca JavaScript-ul Streamline (schimbarea variantei) să-l găsească; nu trimite formularul {%- endcomment -%}
+      <button type="button" data-add-to-cart class="hide" hidden aria-hidden="true" tabindex="-1" style="display:none"><span data-add-to-cart-text data-default-text=""></span></button>
+      <button type="button" class="btn btn--full mem-paused__btn" disabled="disabled">
+        {{ settings.mem_pause_button | default: 'Revine în ianuarie' | escape }}
+      </button>
+      {%- if settings.mem_pause_note != blank -%}
+        <p class="mem-paused__note">{{ settings.mem_pause_note | escape }}</p>
+      {%- endif -%}
+    {%- else -%}
     <button
       {% if product.empty? %}type="button"{% else %}type="submit"{% endif %}
       name="add"
@@ -45,6 +57,7 @@
         {{ button_text }}
       </span>
     </button>
+    {%- endif -%}
 
     {%- if enable_dynamic_buttons -%}
       {{ form | payment_button }}

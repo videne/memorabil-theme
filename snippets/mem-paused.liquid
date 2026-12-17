@@ -1,0 +1,22 @@
+{%- comment -%}
+  Memorabil: pauza de sărbători pentru produsele făcute la comandă.
+  Afișează „1” dacă pauza e pornită (Theme settings → Memorabil → „Pauză: produse la comandă”)
+  și produsul NU e unul din „Tipuri de produs din stoc” (acum FELICITARE, Stickere, Semne de carte).
+  Folosire: {% capture mem_paused %}{% render 'mem-paused', product: product %}{% endcapture %}
+{%- endcomment -%}
+{%- liquid
+  if settings.mem_pause_enable and product != blank and product.gift_card? == false
+    assign paused = true
+    assign product_type = product.type | downcase | strip
+    assign stock_types = settings.mem_stock_types | downcase | split: ','
+    for t in stock_types
+      assign t_clean = t | strip
+      if t_clean != blank and t_clean == product_type
+        assign paused = false
+      endif
+    endfor
+    if paused
+      echo '1'
+    endif
+  endif
+-%}
