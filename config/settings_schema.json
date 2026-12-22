@@ -886,6 +886,13 @@
         "default": false
       },
       {
+        "type": "checkbox",
+        "id": "mem_pause_all",
+        "label": "Oprește tot magazinul",
+        "info": "Opresc și produsele din stoc (stickere, felicitări, semne de carte). Nu se mai poate comanda nimic.",
+        "default": false
+      },
+      {
         "type": "text",
         "id": "mem_pause_button",
         "label": "Textul butonului",
@@ -895,7 +902,7 @@
         "type": "textarea",
         "id": "mem_pause_note",
         "label": "Textul de sub buton",
-        "default": "Am luat o pauză de sărbători. Poți comanda din nou din ianuarie. Până atunci, stickerele, felicitările și semnele de carte pleacă în continuare."
+        "default": "Am luat o pauză de sărbători. Poți comanda din nou din ianuarie 2027."
       },
       {
         "type": "header",

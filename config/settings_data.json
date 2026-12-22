@@ -10,6 +10,7 @@
 {
   "current": {
     "mem_pause_enable": true,
+    "mem_pause_all": true,
     "color_body_bg": "#ffffff",
     "color_body_text": "#111111",
     "color_button": "#0064FA",
